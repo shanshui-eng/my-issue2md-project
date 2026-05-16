@@ -1,7 +1,11 @@
 package main
 
-import "fmt"
+import (
+	"fmt"
+	"os"
+)
 
 func main() {
-	fmt.Println("issue2md - convert issues to markdown")
+	fmt.Fprintf(os.Stderr, "issue2md: use 'go build ./cmd/issue2md/' or 'make build' to build\n")
+	os.Exit(1)
 }

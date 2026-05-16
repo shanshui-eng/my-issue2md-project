@@ -1,0 +1,44 @@
+[
+  {
+    "id": 2001,
+    "user": {
+      "login": "reviewer-2",
+      "id": 5001
+    },
+    "body": "Can we add a test case for the nil scenario?",
+    "created_at": "2026-02-20T15:30:00Z",
+    "updated_at": "2026-02-20T15:30:00Z",
+    "reactions": {
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0,
+      "total_count": 0
+    }
+  },
+  {
+    "id": 2002,
+    "user": {
+      "login": "fixer-bot",
+      "id": 4001
+    },
+    "body": "Done, added table-driven test covering nil cache entry.",
+    "created_at": "2026-02-20T16:00:00Z",
+    "updated_at": "2026-02-20T16:00:00Z",
+    "reactions": {
+      "+1": 2,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0,
+      "total_count": 2
+    }
+  }
+]

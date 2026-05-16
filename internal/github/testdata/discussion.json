@@ -1,0 +1,111 @@
+{
+  "data": {
+    "repository": {
+      "discussion": {
+        "title": "Best practice for error handling in Go?",
+        "body": "What's the recommended approach for error handling in Go? Should I\nuse custom error types or just fmt.Errorf with wrapping?",
+        "author": {
+          "login": "learner"
+        },
+        "createdAt": "2026-03-10T08:00:00Z",
+        "updatedAt": "2026-03-12T20:00:00Z",
+        "category": {
+          "name": "Q&A"
+        },
+        "answer": {
+          "body": "The idiomatic approach is to use `fmt.Errorf(\"context: %w\", err)` for\nwrapping. Reserve custom error types for when callers need to\nprogrammatically inspect the error.",
+          "author": {
+            "login": "gopher-expert"
+          },
+          "createdAt": "2026-03-10T09:00:00Z"
+        },
+        "reactions": {
+          "THUMBS_UP": 8,
+          "THUMBS_DOWN": 0,
+          "LAUGH": 0,
+          "HOORAY": 2,
+          "CONFUSED": 0,
+          "HEART": 0,
+          "ROCKET": 0,
+          "EYES": 0
+        },
+        "comments": {
+          "nodes": [
+            {
+              "body": "The idiomatic approach is to use `fmt.Errorf(\"context: %w\", err)` for\nwrapping. Reserve custom error types for when callers need to\nprogrammatically inspect the error.",
+              "author": {
+                "login": "gopher-expert"
+              },
+              "createdAt": "2026-03-10T09:00:00Z",
+              "reactions": {
+                "THUMBS_UP": 5,
+                "THUMBS_DOWN": 0,
+                "LAUGH": 0,
+                "HOORAY": 1,
+                "CONFUSED": 0,
+                "HEART": 0,
+                "ROCKET": 0,
+                "EYES": 0
+              }
+            },
+            {
+              "body": "Thanks! That makes sense. So custom types only when `errors.Is`\nor `errors.As` is needed?",
+              "author": {
+                "login": "learner"
+              },
+              "createdAt": "2026-03-10T09:30:00Z",
+              "reactions": {
+                "THUMBS_UP": 1,
+                "THUMBS_DOWN": 0,
+                "LAUGH": 0,
+                "HOORAY": 0,
+                "CONFUSED": 0,
+                "HEART": 0,
+                "ROCKET": 0,
+                "EYES": 0
+              }
+            },
+            {
+              "body": "Exactly. Use `errors.Is` for sentinel errors and `errors.As` for\ncustom types. The key principle: \"Errors are values.\"",
+              "author": {
+                "login": "gopher-expert"
+              },
+              "createdAt": "2026-03-10T10:00:00Z",
+              "reactions": {
+                "THUMBS_UP": 3,
+                "THUMBS_DOWN": 0,
+                "LAUGH": 0,
+                "HOORAY": 0,
+                "CONFUSED": 0,
+                "HEART": 0,
+                "ROCKET": 0,
+                "EYES": 0
+              }
+            },
+            {
+              "body": "Great discussion, learned a lot!",
+              "author": {
+                "login": "newbie-dev"
+              },
+              "createdAt": "2026-03-12T20:00:00Z",
+              "reactions": {
+                "THUMBS_UP": 0,
+                "THUMBS_DOWN": 0,
+                "LAUGH": 0,
+                "HOORAY": 0,
+                "CONFUSED": 0,
+                "HEART": 0,
+                "ROCKET": 0,
+                "EYES": 0
+              }
+            }
+          ],
+          "pageInfo": {
+            "hasNextPage": false,
+            "endCursor": "Y3Vyc29yOnYyOpHOA3F1Yw=="
+          }
+        }
+      }
+    }
+  }
+}

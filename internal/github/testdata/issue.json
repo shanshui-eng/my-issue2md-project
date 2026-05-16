@@ -1,0 +1,38 @@
+{
+  "url": "https://api.github.com/repos/acme/project/issues/42",
+  "html_url": "https://github.com/acme/project/issues/42",
+  "number": 42,
+  "title": "Add retry logic to HTTP client",
+  "state": "open",
+  "locked": false,
+  "user": {
+    "login": "dev-user",
+    "id": 1001,
+    "avatar_url": "https://avatars.githubusercontent.com/u/1001"
+  },
+  "labels": [
+    {"name": "enhancement"},
+    {"name": "help-wanted"}
+  ],
+  "assignees": [
+    {"login": "dev-user", "id": 1001}
+  ],
+  "milestone": {
+    "title": "v2.0"
+  },
+  "body": "We need to add exponential backoff retry logic to the HTTP client used\nfor external API calls.\n\n```go\nclient := NewRetryClient(maxRetries: 3, baseDelay: 1*time.Second)\n```",
+  "created_at": "2026-01-15T10:30:00Z",
+  "updated_at": "2026-05-01T08:00:00Z",
+  "closed_at": null,
+  "reactions": {
+    "+1": 12,
+    "-1": 0,
+    "laugh": 3,
+    "hooray": 5,
+    "confused": 0,
+    "heart": 2,
+    "rocket": 1,
+    "eyes": 8,
+    "total_count": 31
+  }
+}

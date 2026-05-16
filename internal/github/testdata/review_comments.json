@@ -1,0 +1,23 @@
+[
+  {
+    "id": 3001,
+    "user": {
+      "login": "reviewer-2",
+      "id": 5001
+    },
+    "body": "LGTM :+1:",
+    "created_at": "2026-02-21T08:45:00Z",
+    "updated_at": "2026-02-21T08:45:00Z",
+    "reactions": {
+      "+1": 4,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 1,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0,
+      "total_count": 5
+    }
+  }
+]
